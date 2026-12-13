@@ -1,23 +1,51 @@
 
-function Navbar() {
+import { useState } from "react";
+
+function Navbar({ searchTerm, setSearchTerm }) {
+  const [searchOpen, setSearchOpen] = useState(false);
+
   return (
     <nav className="navbar">
 
-      {/* Website Logo */}
       <h2 className="logo">STREAMVIBE</h2>
 
-      {/* Navigation Links */}
       <ul className="nav-links">
-        <li>Home</li>
-        <li>Movies</li>
-        <li>TV Shows</li>
-        <li>My List</li>
+        <li>
+          <a href="#home">Home</a>
+        </li>
+        <li>
+          <a href="#trending">Trending</a>
+        </li>
+        <li>
+          <a href="#comedy">Comedy</a>
+        </li>
+        <li>
+          <a href="#action">Action</a>
+        </li>
       </ul>
 
-      {/* Right Side Icons */}
       <div className="nav-icons">
-        <span>🔍</span>
+
+        {searchOpen && (
+          <input
+            type="text"
+            placeholder="Search shows..."
+            value={searchTerm}
+            onChange={(e) => setSearchTerm(e.target.value)}
+            className="search-input"
+          />
+        )}
+
+        <button
+          className="icon-button"
+          onClick={() => setSearchOpen(!searchOpen)}
+          aria-label="Toggle search"
+        >
+          🔍
+        </button>
+
         <span>👤</span>
+
       </div>
 
     </nav>

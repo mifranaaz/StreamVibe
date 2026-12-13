@@ -6,7 +6,7 @@ export const shows = [
     genre: "Action",
     year: 2025,
     rating: 8.9,
-    poster: "https://placehold.co/300x450/172554/ffffff?text=Dark+Horizon"
+    poster: "/posters/dark-horizon.jpg"
   },
   {
     id: 2,
@@ -14,7 +14,7 @@ export const shows = [
     genre: "Romance",
     year: 2024,
     rating: 8.2,
-    poster: "https://placehold.co/300x450/831843/ffffff?text=Love+in+Paris"
+    poster: "/posters/love-paris.jpg"
   },
   {
     id: 3,
@@ -22,7 +22,7 @@ export const shows = [
     genre: "Action",
     year: 2023,
     rating: 9.1,
-    poster: "https://placehold.co/300x450/292524/ffffff?text=Last+Kingdom"
+    poster:"/posters/last-kingdom.jpg"
   },
   {
     id: 4,
@@ -30,7 +30,7 @@ export const shows = [
     genre: "Comedy",
     year: 2025,
     rating: 7.8,
-    poster: "https://placehold.co/300x450/713f12/ffffff?text=Crazy+Neighbours"
+    poster:"/posters/crazy-neighbours.jpg"
   },
   {
     id: 5,
@@ -38,7 +38,7 @@ export const shows = [
     genre: "Sci-Fi",
     year: 2024,
     rating: 9.3,
-    poster: "https://placehold.co/300x450/312e81/ffffff?text=Beyond+Stars"
+    poster:"/posters/beyond-stars.jpg"
   },
   {
     id: 6,
@@ -46,7 +46,7 @@ export const shows = [
     genre: "Thriller",
     year: 2023,
     rating: 8.7,
-    poster: "https://placehold.co/300x450/111827/ffffff?text=Midnight+Mystery"
+    poster: "/posters/midnight-mystery.jpg"
   },
   {
     id: 7,
@@ -54,7 +54,7 @@ export const shows = [
     genre: "Comedy",
     year: 2022,
     rating: 7.9,
-    poster: "https://placehold.co/300x450/854d0e/ffffff?text=Funny+Family"
+    poster:"/posters/funny-family.jpg"
   },
   {
     id: 8,
@@ -62,7 +62,7 @@ export const shows = [
     genre: "Adventure",
     year: 2025,
     rating: 8.5,
-    poster: "https://placehold.co/300x450/164e63/ffffff?text=Ocean+Secrets"
+    poster:"/posters/ocean-secrets.jpg"
   },
   {
     id: 9,
@@ -70,7 +70,7 @@ export const shows = [
     genre: "Thriller",
     year: 2024,
     rating: 9.0,
-    poster: "https://placehold.co/300x450/374151/ffffff?text=Shadow+Protocol"
+    poster:"/posters/shadow-protocol.jpg"
   },
   {
     id: 10,
@@ -78,7 +78,7 @@ export const shows = [
     genre: "Romance",
     year: 2023,
     rating: 8.1,
-    poster: "https://placehold.co/300x450/9d174d/ffffff?text=Summer+Dreams"
+    poster:"/posters/summer-dreams.jpg"
   },
   {
     id: 11,
@@ -86,7 +86,7 @@ export const shows = [
     genre: "Sci-Fi",
     year: 2025,
     rating: 9.2,
-    poster: "https://placehold.co/300x450/4338ca/ffffff?text=Galaxy+Warriors"
+    poster:"/posters/galaxy-warriors.jpg"
   },
   {
     id: 12,
@@ -94,6 +94,6 @@ export const shows = [
     genre: "Adventure",
     year: 2022,
     rating: 8.4,
-    poster: "https://placehold.co/300x450/365314/ffffff?text=Wild+Adventure"
+    poster:"/posters/wild-adventure.jpg"
   }
 ];
