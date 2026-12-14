@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 
-function Navbar({ searchTerm, setSearchTerm }) {
+function Navbar({ searchTerm, setSearchTerm, watchlistCount = 0 }) {
   const [searchOpen, setSearchOpen] = useState(false);
 
   return (
@@ -43,6 +43,10 @@ function Navbar({ searchTerm, setSearchTerm }) {
         >
           🔍
         </button>
+
+        <a href="#watchlist" className="nav-watchlist">
+          Watchlist ({watchlistCount})
+        </a>
 
         <span>👤</span>
 

@@ -733,7 +733,7 @@
   overflow: hidden;
 }
 
-.show-poster {
+.poster-container .show-poster {
   opacity: 0;
   transition: opacity 0.4s ease, transform 0.4s ease;
 }
@@ -758,5 +758,247 @@
 @keyframes skeleton-loading {
   to {
     background-position: -200% 0;
+  }
+}
+.genre-filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.genre-filters button {
+  padding: 10px 20px;
+  border: 1px solid #444;
+  border-radius: 20px;
+  background: #181818;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.genre-filters button:hover,
+.genre-filters button.active {
+  background: #e50914;
+  border-color: #e50914;
+}
+
+.genre-filters {
+  display: flex;
+  gap: 12px;
+  padding: 20px 4%;
+  flex-wrap: wrap;
+}
+
+.genre-filters button {
+  padding: 9px 20px;
+  border: 1px solid #555;
+  border-radius: 20px;
+  background: #222;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.genre-filters button:hover,
+.genre-filters button.active {
+  background: #e50914;
+  border-color: #e50914;
+}
+
+.empty-message,
+.selected-show-message {
+  color: white;
+  padding: 25px 4%;
+  font-size: 16px;
+}
+
+/* NAVBAR WATCHLIST COUNT */
+
+.nav-watchlist {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: rgba(229, 9, 20, 0.16);
+  border: 1px solid rgba(229, 9, 20, 0.5);
+  white-space: nowrap;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.nav-watchlist:hover {
+  background: #e50914;
+  border-color: #e50914;
+}
+
+/* WATCHLIST ROW & BUTTONS */
+
+.watchlist-empty {
+  color: #aaaab4;
+  font-size: 15px;
+  padding: 18px 0 8px;
+}
+
+.show-info p {
+  color: #b9b9c3;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.watchlist-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 8px 12px;
+  border: 1px solid #e50914;
+  border-radius: 6px;
+  background: #e50914;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.watchlist-btn:hover {
+  background: #b80710;
+  border-color: #b80710;
+}
+
+.watchlist-btn.in-watchlist {
+  background: #252530;
+  border-color: #555566;
+}
+
+.watchlist-btn.in-watchlist:hover {
+  background: #333342;
+  border-color: #77778a;
+}
+
+/* SHOW DETAILS MODAL */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-content {
+  width: 100%;
+  max-width: 680px;
+  background: #171720;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+}
+
+.modal-poster {
+  width: 240px;
+  min-height: 340px;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+}
+
+.modal-details {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.modal-genre {
+  align-self: flex-start;
+  background: rgba(229, 9, 20, 0.16);
+  color: #ff5661;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.modal-details h2 {
+  font-size: 28px;
+  margin-top: 12px;
+  color: #ffffff;
+}
+
+.modal-meta {
+  margin: 18px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #ccccd3;
+  font-size: 15px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.modal-actions .watchlist-btn {
+  width: auto;
+  margin-top: 0;
+  padding: 10px 18px;
+  font-size: 14px;
+}
+
+.modal-close-btn {
+  padding: 10px 18px;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.modal-close-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #888;
+}
+
+@media (max-width: 600px) {
+  .modal-content {
+    flex-direction: column;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .modal-poster {
+    width: 100%;
+    height: 260px;
+    min-height: 0;
+  }
+
+  .modal-details {
+    padding: 20px;
+  }
+
+  .modal-details h2 {
+    font-size: 22px;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+
+  .nav-watchlist {
+    font-size: 12px;
+    padding: 5px 10px;
   }
 }
