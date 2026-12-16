@@ -1,57 +1,66 @@
+import { Link } from "react-router-dom";
 
-import { useState } from "react";
-
-function Navbar({ searchTerm, setSearchTerm, watchlistCount = 0 }) {
-  const [searchOpen, setSearchOpen] = useState(false);
-
+function Navbar({
+  searchTerm,
+  setSearchTerm,
+  onSearchSubmit,
+  onResetHome,
+  watchlistCount = 0,
+}) {
   return (
     <nav className="navbar">
-
-      <h2 className="logo">STREAMVIBE</h2>
+      <Link to="/" className="logo" onClick={onResetHome}>
+        STREAMVIBE
+      </Link>
 
       <ul className="nav-links">
         <li>
-          <a href="#home">Home</a>
+          <Link to="/" onClick={onResetHome}>
+            Home
+          </Link>
         </li>
         <li>
-          <a href="#trending">Trending</a>
+          <Link to="/#trending" onClick={onResetHome}>
+            Trending
+          </Link>
         </li>
         <li>
-          <a href="#comedy">Comedy</a>
+          <Link to="/#comedy" onClick={onResetHome}>
+            Comedy
+          </Link>
         </li>
         <li>
-          <a href="#action">Action</a>
+          <Link to="/#action" onClick={onResetHome}>
+            Action
+          </Link>
         </li>
       </ul>
 
       <div className="nav-icons">
-
-        {searchOpen && (
+        <form className="search-form" onSubmit={onSearchSubmit}>
           <input
-            type="text"
+            type="search"
             placeholder="Search shows..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             className="search-input"
+            aria-label="Search shows"
           />
-        )}
+          <button
+            type="submit"
+            className="icon-button"
+            aria-label="Search"
+          >
+            🔍
+          </button>
+        </form>
 
-        <button
-          className="icon-button"
-          onClick={() => setSearchOpen(!searchOpen)}
-          aria-label="Toggle search"
-        >
-          🔍
-        </button>
-
-        <a href="#watchlist" className="nav-watchlist">
+        <Link to="/#watchlist" className="nav-watchlist">
           Watchlist ({watchlistCount})
-        </a>
+        </Link>
 
         <span>👤</span>
-
       </div>
-
     </nav>
   );
 }

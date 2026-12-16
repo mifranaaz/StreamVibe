@@ -1,10 +1,8 @@
-
 import ShowCard from "./ShowCard";
 
 function ShowRow({
   title,
   shows,
-  onSelect,
   watchlist = [],
   onToggleWatchlist,
   emptyMessage,
@@ -21,7 +19,6 @@ function ShowRow({
             <ShowCard
               key={show.id}
               show={show}
-              onSelect={onSelect}
               watchlist={watchlist}
               onToggleWatchlist={onToggleWatchlist}
             />
